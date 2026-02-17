@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Сырые данные из ClickHouse
+    database: analytics
+    schema: analytics
+    tables:
+      - name: taxi_trips
+        description: Данные о поездках NYC Yellow Taxi за январь 2023
+        columns:
+          - name: tpep_pickup_datetime
+            description: Время начала поездки
+          - name: tpep_dropoff_datetime
+            description: Время окончания поездки
+          - name: total_amount
+            description: Общая стоимость поездки

@@ -1,0 +1,51 @@
+datasets/*
+*.log
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+dbt/.user.yml
+
+# Data files
+datasets/*.parquet
+datasets/*.csv
+*.db
+
+# Docker
+clickhouse/data/
+superset_home/
+
+# Superset — оставляем только docker-compose и скрипты docker/
+superset/*
+!superset/docker-compose*.yml
+!superset/docker
+
+# Secrets
+.env
+.env-local
+docker/.env-local
+*.key
+*.pem
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
